@@ -1,16 +1,17 @@
 .Mis-Vuelos {
 
-    margin-left : 10px;
-    margin-top : 20px;
+    width : 100%;
+    max-width : 1200px;
+    margin : 36px auto 0;
     color : #1a1a1a;
-    filter : drop-shadow(0 10px 20px rgba(0, 0, 0, -45));
-    transition : transform .25s;
 
 } .Mis-Vuelos h2, .Mis-Vuelos p {
 
     margin : 0;
 
-} .Mis-Vuelos-Header {
+}
+
+.Mis-Vuelos-Header {
 
     display : flex;
     justify-content : space-between;
@@ -22,7 +23,7 @@
 } .Mis-Vuelos .Mis-Vuelos-Kanji {
 
     display : block;
-    color : #e63046;
+    color : #e63946;
     font-size : 14px;
     letter-spacing : 6px;
     margin-bottom : 4px;
@@ -41,11 +42,13 @@
     font-size : 14px;
     margin-top : 4px;
 
-} .Mis-Vuelos-Total {
+}
+
+.Mis-Vuelos-Total {
 
     min-width : 110px;
     padding : 12px 18px;
-    border-radius : 14px ;
+    border-radius : 14px;
     background : rgba(15, 12, 35, .6);
     border : 1px solid rgba(255, 255, 255, .1);
     backdrop-filter : blur(14px);
@@ -61,7 +64,7 @@
     line-height : 1;
     color : #38bdf8;
 
-} .Mis-Vuelos-Total p {
+} .Mis-Vuelos .Mis-Vuelos-Total p {
 
     font-size : 11px;
     letter-spacing : 1px;
@@ -69,10 +72,12 @@
     color : rgba(255, 255, 255, .6);
     margin-top : 4px;
 
-} .Mis-Vuelos-Grid {
+}
+
+.Mis-Vuelos-Grid {
 
     display : grid;
-    grid-template-columns : repeat(auto-fill, minmax(400px, 1fr));
+    grid-template-columns : repeat(auto-fill, minmax(min(400px, 100%), 1fr));
     gap : 22px;
 
 } .Mis-Vuelos-Item {
@@ -99,24 +104,24 @@
     font-size : 15px;
     text-align : center;
 
-} @Media ( max-width : 768px ) {
+}
+
+@media (max-width : 768px) {
 
     .Mis-Vuelos .Mis-Vuelos-Header h2 {
-
         font-size : 26px;
-
-    } .Mis-Vuelos-Grid {
-
-        grid-template-columns : 1fr;
-
     }
 
-} @Media ( max-width : 480px ) {
+    .Mis-Vuelos-Grid {
+        grid-template-columns : 1fr;
+    }
+
+}
+
+@media (max-width : 480px) {
 
     .Mis-Vuelos-Item {
-
         height : 160px;
-
     }
 
 }

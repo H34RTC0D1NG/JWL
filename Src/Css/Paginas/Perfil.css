@@ -1,6 +1,6 @@
 .Perfil {
 
-    --Barra : 93px;
+    --Barra : 110px;
 
     position : relative;
     isolation : isolate;
@@ -8,8 +8,15 @@
     width : 100% !important;
     max-width : none !important;
     margin : 0 !important;
-    padding : 32px 32px 40px calc(var(--Barra) + 32px) !important;
+    padding : 32px 32px var(--Barra) !important;
     box-sizing : border-box;
+
+} .Perfil-Card {
+
+    width : 100%;
+    max-width : 1200px;
+    margin-left : auto;
+    margin-right : auto;
 
 } .Perfil * {
 
@@ -21,7 +28,9 @@
     margin : 0;
     color : white;
 
-} .Perfil-Card {
+}
+
+.Perfil-Card {
 
     border-radius : 4px;
     overflow : hidden;
@@ -36,11 +45,9 @@
 
     height : 110px;
     position : relative;
-    background : radial-gradient(
-        circle at 80% 40%, rgba(230, 57, 70, .9) 0 45px, transparent 46px
-    ) linear-gradient(
-        135deg, #1b1340, #3a1a4a 60%, #6b1d3a
-    );
+    background :
+        radial-gradient(circle at 80% 40%, rgba(230, 57, 70, .9) 0 45px, transparent 46px),
+        linear-gradient(135deg, #1b1340, #3a1a4a 60%, #6b1d3a);
 
 } .Perfil .Perfil-Kanji {
 
@@ -51,7 +58,9 @@
     font-size : 13px;
     letter-spacing : 6px;
 
-} .Perfil-Cuerpo {
+}
+
+.Perfil-Cuerpo {
 
     position : relative;
     z-index : 1;
@@ -75,17 +84,13 @@
     font-size : 34px;
     font-weight : 800;
     color : white;
-    background : linear-gradient(
-        135deg, #38bdf8, #8b5cf6
-    );
+    background : linear-gradient(135deg, #38bdf8, #8b5cf6);
     border : 4px solid #15102b;
     box-shadow : 0 5px 24px rgba(0, 0, 0, .4);
 
 } .Perfil-Avatar.Admin {
 
-    background : linear-gradient(
-        135deg, #e63946, #f59e0b
-    );
+    background : linear-gradient(135deg, #e63946, #f59e0b);
 
 } .Perfil-Info {
 
@@ -113,7 +118,7 @@
     border-radius : 4px;
     font-size : 12px;
     font-weight : 700;
-    background : rgba(56, 185, 248, .15);
+    background : rgba(56, 189, 248, .15);
     color : #38bdf8;
 
 } .Perfil-Rol.Admin {
@@ -138,7 +143,9 @@
     background : #e63946;
     color : white;
 
-} .Perfil-Datos {
+}
+
+.Perfil-Datos {
 
     display : grid;
     grid-template-columns : repeat(3, 1fr);
@@ -167,73 +174,75 @@
     font-size : 15px;
     font-weight : 600;
 
-} .Perfil .Historial {
+}
+
+.Perfil .Historial {
 
     padding : 0;
-    margin-top : 36px;
+    margin : 36px auto 0;
     min-height : auto;
-    max-width : none;
+    max-width : 1200px;
 
-} @keyframes Perfil-Aparecer {
+}
+
+@keyframes Perfil-Aparecer {
 
     from {
-
         opacity : 0;
         transform : translateY(12px);
+    }
 
-    } to {
-
+    to {
         opacity : 1;
         transform : translateY(0);
-
     }
 
-} @Media ( max-width : 768px ) {
+}
+
+@media (max-width : 768px) {
 
     .Perfil {
+        padding : 24px 16px var(--Barra) !important;
+    }
 
-        padding : 24px 16px 24px calc(var(--Barra) + 16px);
-      
-    } .Perfil-Datos {
-
+    .Perfil-Datos {
         grid-template-columns : 1fr;
-            
-    } .Perfil-Datos div + div {
+    }
 
+    .Perfil-Datos div + div {
         border-left : none;
         border-top : 1px solid rgba(255, 255, 255, .08);
-
     }
 
-} @Media ( max-width : 480px ) {
+}
+
+@media (max-width : 480px) {
 
     .Perfil {
+        padding : 20px 12px var(--Barra) !important;
+    }
 
-        padding : 20px 12px 20px calc(var(--Barra) + 12px);
-
-    } .Perfil-Cuerpo {
-
+    .Perfil-Cuerpo {
         padding : 12px 18px 18px;
+    }
 
-    } .Perfil-Avatar {
-
+    .Perfil-Avatar {
         margin-top : -50px;
         width : 76px;
         height : 76px;
         font-size : 26px;
+    }
 
-    } .Perfil .Perfil-Info h2 {
-
+    .Perfil .Perfil-Info h2 {
         font-size : 22px;
+    }
 
-    } .Perfil-Salir {
-
+    .Perfil-Salir {
         width : 100%;
+    }
 
-    } .Perfil-Datos div {
-
+    .Perfil-Datos div {
         padding : 12px 18px;
-
     }
 
 }

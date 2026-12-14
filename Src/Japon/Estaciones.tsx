@@ -8,7 +8,7 @@ function Estaciones() {
     return (
 
         <section id = 'Estacion'>
-            <Live Enlace = '../../Src/Assets/Lives/Rain_Live.mp4' />
+            <Live Enlace = '../../Src/Assets/Lives/Gate_Live.mp4' />
             <div className = 'Wrap Inverso'>
                 <div className = 'Texto'>
 
