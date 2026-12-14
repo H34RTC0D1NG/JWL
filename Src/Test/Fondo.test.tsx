@@ -1,4 +1,4 @@
-import Fondo from '../Componentes/Atomos/Fondo'
+import Fondo from '../Componentes/Moleculas/Slide'
 import { render } from '@testing-library/react'
 import { test, expect } from 'vitest'
 

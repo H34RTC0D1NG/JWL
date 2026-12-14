@@ -1,7 +1,6 @@
 import { FaEnvelope, FaPhone, FaMapMarkerAlt, FaClock } from 'react-icons/fa'
 import Contacto from '../Componentes/Organismos/Formularios/Contacto'
 import CardContact from '../Componentes/Moleculas/CardContact'
-import Separador from '../Componentes/Atomos/Separador'
 import Cerezo from '../Componentes/Atomos/Cerezo'
 import Live from '../Componentes/Atomos/Live'
 import { MdContacts } from 'react-icons/md'
@@ -11,8 +10,6 @@ function Contact() {
     return (
 
         <>
-
-            <Separador />
 
             <section id = 'Contacto'>
                 <Cerezo />

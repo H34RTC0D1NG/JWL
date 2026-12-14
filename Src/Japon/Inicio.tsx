@@ -1,7 +1,5 @@
-import Live from '../Componentes/Atomos/Live'
-
-import Gastronomia from '../Componentes/Atomos/Gastronomia'
 import Explorar from '../Componentes/Atomos/Explorar'
+import Live from '../Componentes/Atomos/Live'
 
 import '../Css/Paginas/Inicio.css'
 
@@ -31,7 +29,6 @@ function Inicio() {
 
                 <div className = 'Acciones'>
                     <Explorar />
-                    <Gastronomia />
                 </div>
             </div>
         </section>

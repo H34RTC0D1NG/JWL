@@ -1,4 +1,5 @@
 import { API_USUARIOS, CabeceraToken, CerrarSesion, GuardarSesion, ObtenerToken, useSesion } from '../Datos/Servicio'
+import { RiLogoutCircleRLine } from 'react-icons/ri'
 import MisVuelos from '../Componentes/Organismos/Extenciones/MisVuelos'
 import Historial from '../Componentes/Moleculas/Historial'
 import { Navigate, useNavigate } from 'react-router-dom'
@@ -37,18 +38,18 @@ function Perfil() {
                 console.log('Perfil:', e.message)
                 if (e.message === 'Sesion Expirada') {
                     CerrarSesion()
-                    Navegar('/Account', { state : { Modo : 'Registro' } })
+                    Navegar('/Account', { state : { Modo : 'Login' } })
                 }
             })
     }, [])
  
     if (!Sesion) {
-        return <Navigate to = '/Account' state = {{ Modo : 'Registro' }} replace />
+        return <Navigate to = '/Account' state = {{ Modo : 'Login' }} replace />
     }
  
     const Salir = () => {
         CerrarSesion()
-        Navegar('/Account', { state : { Modo : 'Registro' } })
+        Navegar('/Account', { state : { Modo : 'Login' } })
     }
  
     const Inciales = (Nombre : string) => {
@@ -98,7 +99,7 @@ function Perfil() {
                     </div>
  
                     <button className = 'Perfil-Salir' onClick = {Salir}>
-                        Cerrar Sesión
+                        <RiLogoutCircleRLine style = {{ width : '20px', height : '20px' }} /> 
                     </button>
                 </div>
                 <div className = 'Perfil-Datos'>

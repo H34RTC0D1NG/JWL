@@ -1,4 +1,4 @@
-import '../../Css/Botones/Explorar.css'
+import '../../Css/Atomos/Explorar.css'
 
 import { Link } from 'react-router-dom'
 

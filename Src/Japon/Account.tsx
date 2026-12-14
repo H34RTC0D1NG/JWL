@@ -29,7 +29,7 @@ function Account() {
 
         <>
 
-            <Live Enlace = '../../Src/Assets/Lives/Rain_Live.mp4' />
+            <Live Enlace = '../../Src/Assets/Lives/Spring_Live.mp4' />
 
             {Modo === 'Login'
                 ? <Login key = 'Login' CorreoInicial = {CorreoNuevo} IrRegistro = {IrRegistro} />

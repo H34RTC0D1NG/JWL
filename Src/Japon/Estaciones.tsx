@@ -1,4 +1,4 @@
-import Fondo from '../Componentes/Atomos/Fondo'
+import Fondo from '../Componentes/Moleculas/Fondo'
 import { FaCloudSun } from 'react-icons/fa6'
 import '../Css/Paginas/Estaciones.css'
 
@@ -8,7 +8,7 @@ function Estaciones() {
     return (
 
         <section id = 'Estacion'>
-            <Live Enlace = '../../Src/Assets/Lives/Spring_Live.mp4' />
+            <Live Enlace = '../../Src/Assets/Lives/Rain_Live.mp4' />
             <div className = 'Wrap Inverso'>
                 <div className = 'Texto'>
 

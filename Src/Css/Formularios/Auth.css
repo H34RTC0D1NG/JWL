@@ -1,6 +1,6 @@
 .Auth {
 
-    --Barra : 93px;
+    --Navbar : 90px;
 
     position : relative;
     z-index : 1;
@@ -8,7 +8,7 @@
     display : flex;
     align-items : center;
     justify-content : center;
-    padding : 40px 24px 40px calc(var(--Barra) + 24px);
+    padding : 30px 24px var(--Navbar);
     box-sizing : border-box;
     font-family : 'Segoe UI', Arial, Sans-Serif;
     color : white;
@@ -47,7 +47,7 @@
     left : 0;
     right : 0;
     height : 4px;
-    background : linear-gradient(90deg, #e63946, #f472b6); 
+    background : linear-gradient(90deg, #e63946, #f472b6);
 
 } .Auth .Auth-Kanji {
 
@@ -72,7 +72,7 @@
     font-size : 14px;
     text-align : center;
     margin-top : -10px;
-    margin-bottom : 6px;    
+    margin-bottom : 6px;
 
 } .Auth-Campo {
 
@@ -104,7 +104,7 @@
 
     color : rgba(255, 255, 255, .35);
 
-} .Auth-Campo input::focus {
+} .Auth-Campo input:focus {
 
     border-color : #e63946;
     box-shadow : 0 0 0 3px rgba(230, 57, 70, .2);
@@ -115,7 +115,7 @@
 
 } .Auth-Clave input {
 
-    padding : right;
+    padding-right : 56px;
 
 } .Auth-Clave button {
 
@@ -125,17 +125,24 @@
     transform : translateY(-50%);
     border : none;
     background : transparent;
-    font-size : 18px;
+    color : rgba(255, 255, 255, .7);
+    font-size : 14px;
+    font-weight : 600;
     cursor : pointer;
-    padding : 6px;
-    
+    padding : 6px 8px;
+    transition : color .2s;
+
+} .Auth-Clave button:hover {
+
+    color : white;
+
 } .Auth .Auth-Error, .Auth .Auth-Exito {
 
     padding : 10px 14px;
     border-radius : 3px;
     font-size : 13px;
     font-weight : 600;
-    animation : Auth-Aparecer .25 ease both;
+    animation : Auth-Aparecer .25s ease both;
 
 } .Auth .Auth-Error {
 
@@ -172,24 +179,32 @@
 
     opacity : .6;
     cursor : wait;
-    transform : none; 
+    transform : none;
 
 } .Auth .Auth-Link {
 
+    display : flex;
+    align-items : center;
+    justify-content : center;
+    gap : 6px;
     text-align : center;
     font-size : 14px;
     color : rgba(255, 255, 255, .6);
     padding-top : 14px;
     border-top : 1px solid rgba(255, 255, 255, .08);
 
-} .Auth-Link a {
+} .Auth-Link a, .Auth-Link button {
 
+    padding : 0;
+    border : none;
+    background : transparent;
     color : #ff6b76;
+    font-size : 14px;
     font-weight : 700;
     text-decoration : none;
-    margin-left : 4px;
+    cursor : pointer;
 
-} .Auth-Link a:hover {
+} .Auth-Link a:hover, .Auth-Link button:hover {
 
     text-decoration : underline;
 
@@ -207,11 +222,11 @@
 
     }
 
-} @Media ( max-width : 480px ) {
+} @media ( max-width : 480px ) {
 
     .Auth {
 
-        padding : 20px 12px 20px calc(var(--Barra) + 12px);
+        padding : 16px 12px var(--Navbar);
 
     } .Auth-Card {
 
